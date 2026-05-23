@@ -1,0 +1,6 @@
+{
+  "name": "Kiểm Soát Gout",
+  "description": "Ứng dụng theo dõi chỉ số axit uric, nhật ký cơn đau gout, lượng nước uống, và đánh giá dinh dưỡng purin qua AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
